@@ -1,6 +1,6 @@
-# PS5: Does a Covered Call Fund Beat Holding Its Shares?
+# Does a Covered Call Fund Beat Holding Its Shares?
 
-*CHEME 5660 · Cornell University · Fall 2026 · Advanced track · Julia*
+*Cornell CHEME 5660, Problem Set 5 · Fall 2026 · Advanced track · Julia*
 
 A simulated covered-call fund on 29 tickers. Each month the fund sells a call at about 0.25 delta against its shares and collects the premium. The fund runs for seven months on real 2026 option prices (April–October) and is compared against holding the shares, SPY and cash. A collar variant also buys a 0.10-delta put. Black–Scholes model premiums, at historical and at implied volatility, are compared against market premiums.
 
